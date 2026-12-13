@@ -1,0 +1,270 @@
+// Single source of truth for company facts.
+// All facts below are taken from the current site alliance-group.if.ua — do not add invented data.
+
+export const site = {
+  name: 'Група компаній «Альянс»',
+  short: 'ГК «Альянс»',
+  tagline: 'Гарантуємо враження',
+  url: 'https://alliance-group.if.ua',
+  city: 'Івано-Франківськ',
+  phone: { label: '+38 0342 74 46 00', href: 'tel:+380342744600' },
+  email: 'office@alliance-group.if.ua',
+  address: 'м. Івано-Франківськ, Калуське шосе, 2К',
+  addressShort: 'Калуське шосе, 2К',
+  mapQuery: 'Калуське шосе 2К, Івано-Франківськ',
+  stats: [
+    { value: 60000, suffix: '+', display: '60 000+', label: 'клієнтів довіряють нам' },
+    { value: 17, suffix: '', display: '17', label: 'років досвіду' },
+    { value: 10, suffix: '', display: '10', label: 'світових брендів' },
+    { value: 10000, suffix: '+', display: '10 000+', label: 'м² загальної площі автоцентрів' },
+  ],
+};
+
+// Brands for lead-form selects
+export const leadBrands = ['BMW', 'Volkswagen', 'Škoda', 'Mazda', 'Suzuki', 'Ford', 'Nissan', 'Mitsubishi', 'MG', 'Fiat', 'Інша марка'];
+
+export const leadPurposes = [
+  { id: 'new', label: 'Новий автомобіль' },
+  { id: 'used', label: 'Авто з пробігом' },
+  { id: 'service', label: 'Сервіс / ТО' },
+  { id: 'body', label: 'Кузовний ремонт' },
+  { id: 'detailing', label: 'Детейлінг' },
+  { id: 'credit', label: 'Кредит / лізинг' },
+  { id: 'tradein', label: 'Trade-in' },
+];
+
+export const dealers = [
+  {
+    id: 'bmw', brand: 'BMW', company: 'Альянс Преміум', type: 'new', logo: 'bmw', photo: 'dc-bmw', car: 'bmw-5',
+    role: 'Офіційний дилер BMW',
+    address: 'Калуське шосе, 2Н',
+    hotline: '0 800 330 979',
+    site: 'http://bmw.if.ua/', siteLabel: 'bmw.if.ua',
+    instagram: 'https://www.instagram.com/bmw.if/', insta: 'bmw.if',
+    instaText: 'Преміум, який говорить сам за себе. Стеж за життям BMW у нашому автоцентрі — найяскравіші події, авто і стиль.',
+    lead: 'Офіційний дилер BMW в Івано-Франківську та області.',
+    services: [
+      'Продаж нових автомобілів та авто з пробігом',
+      'Програма Trade-in',
+      'Сервісне обслуговування, гарантійний та післягарантійний ремонт',
+      'Кузовний ремонт і фарбування за стандартами BMW',
+      'Оригінальні запчастини та аксесуари',
+      'Кредит, лізинг та страхування',
+    ],
+    legal: '/bmw_info/',
+  },
+  {
+    id: 'vw', brand: 'Volkswagen', company: 'Альянс-ІФ', type: 'new', logo: 'vw', photo: 'dc-vw', car: 'vw-touareg',
+    role: 'Офіційний дилер Volkswagen',
+    address: 'вул. Надрічна, 7',
+    hotline: '0 800 330 959',
+    site: 'https://vw.if.ua', siteLabel: 'vw.if.ua',
+    instagram: 'https://www.instagram.com/volkswagen.if/', insta: 'volkswagen.if',
+    instaText: 'Стабільність, комфорт і впевненість у кожному кілометрі. Volkswagen — класика, яка завжди на крок попереду.',
+    lead: 'Продаж і повне післяпродажне обслуговування автомобілів Volkswagen.',
+    services: [
+      'Продаж автомобілів Volkswagen',
+      'Післяпродажне, гарантійне та післягарантійне обслуговування',
+      'Оригінальні автозапчастини та аксесуари',
+      'Послуги страхування',
+      'Фінансування від Porsche Finance Group',
+      'Trade-in',
+    ],
+    legal: '/vw_info/',
+  },
+  {
+    id: 'skoda', brand: 'Škoda', company: 'Альянс-ІФ', type: 'new', logo: 'skoda', photo: 'dc-skoda', car: 'skoda-kodiaq',
+    role: 'Офіційний дилер Škoda',
+    address: 'Калуське шосе, 2М',
+    hotline: '0 800 330 560',
+    site: 'http://www.skoda.if.ua/', siteLabel: 'skoda.if.ua',
+    instagram: 'https://www.instagram.com/skoda.if/', insta: 'skoda.if',
+    instaText: 'Надійність, стиль і технології — слідкуй за життям Škoda в Івано-Франківську, дізнавайся про нові моделі та вигідні пропозиції першим!',
+    lead: 'ТОВ «Альянс-ІФ» — офіційний дилер Škoda в Івано-Франківську.',
+    services: [
+      'Продаж нових автомобілів',
+      'Післяпродажне, гарантійне та післягарантійне обслуговування',
+      'Послуги страхування',
+      'Фінансування та кредитування',
+      'Програма trade-in',
+    ],
+    legal: '/legal_info/',
+  },
+  {
+    id: 'mazda', brand: 'Mazda', company: 'Альянс-ІФ', type: 'new', logo: 'mazda', photo: 'dc-mazda', car: 'hero-mazda',
+    role: 'Офіційний дилер Mazda',
+    address: 'Калуське шосе, 2М',
+    hotline: '0 800 330 940',
+    site: 'http://mazda.if.ua/', siteLabel: 'mazda.if.ua',
+    instagram: 'https://www.instagram.com/mazda.if/', insta: 'mazda.if',
+    instaText: 'Відчуй дух драйву та японської досконалості — стеж за новинками Mazda, нашими подіями та живими емоціями з автосалону!',
+    lead: 'ТОВ «Альянс-ІФ» — офіційний дилер Mazda в Івано-Франківську та області. В автосалоні представлений повний модельний ряд Mazda.',
+    services: [
+      'Нові автомобілі Mazda для приватних і корпоративних клієнтів',
+      'Trade-in — обмін старого автомобіля на новий Mazda',
+      'Повний модельний ряд в автосалоні',
+      'Кваліфікована консультація від спеціалістів',
+    ],
+    legal: '/legal_info/',
+  },
+  {
+    id: 'suzuki', brand: 'Suzuki', company: 'Альянс-ІФ', type: 'new', logo: 'suzuki', photo: 'dc-suzuki', car: 'suzuki-scross',
+    role: 'Офіційний дилер Suzuki',
+    address: 'Калуське шосе, 2М',
+    hotline: '0 800 330 790',
+    site: 'http://suzuki.if.ua/', siteLabel: 'suzuki.if.ua',
+    instagram: 'https://www.instagram.com/suzuki.if/', insta: 'suzuki.if',
+    instaText: 'Легкість у керуванні, надійність у будь-якій дорозі. Suzuki — коли авто створене для життя без зайвого шуму.',
+    lead: 'ТОВ «Альянс-ІФ» — офіційний дилер Suzuki в Івано-Франківську та області. Автомобільний комплекс, що об’єднує все в одному місці.',
+    services: [
+      'Шоу-рум з автомобілями Suzuki',
+      'Сервісне обслуговування',
+      'Продаж запчастин і аксесуарів',
+      'Кузовний ремонт автомобілів Suzuki',
+    ],
+    legal: '/legal_info/',
+  },
+  {
+    id: 'ford', brand: 'Ford', company: 'Альянс-А', type: 'new', logo: 'ford', photo: 'dc-ford', car: 'ford-ranger',
+    role: 'Офіційний дилер Ford',
+    address: 'Калуське шосе, 2К',
+    hotline: '0 800 330 680',
+    site: 'https://ford.if.ua/', siteLabel: 'ford.if.ua',
+    instagram: 'https://www.instagram.com/ford.if/', insta: 'ford.if',
+    instaText: 'Сила, технології та простота щодня — долучайся до нашої сторінки Ford і слідкуй за подіями, новинами та сервісом!',
+    lead: 'Продаж нових автомобілів Ford, їх гарантійне та технічне обслуговування.',
+    services: [
+      'Продаж нових автомобілів Ford',
+      'Гарантійне та технічне обслуговування',
+      'Оригінальні запасні частини',
+      'Аксесуари та автокосметика',
+    ],
+    legal: '/legal_info/',
+  },
+  {
+    id: 'nissan', brand: 'Nissan', company: 'Альянс-А', type: 'new', logo: 'nissan', photo: 'dc-nissan', car: 'nissan-qashqai',
+    role: 'Офіційний дилер Nissan',
+    address: 'Калуське шосе, 2К',
+    hotline: '0 800 330 980',
+    site: 'https://nissan.if.ua/', siteLabel: 'nissan.if.ua',
+    instagram: 'https://www.instagram.com/nissan.if/', insta: 'nissan.if',
+    instaText: 'Світ сміливого дизайну та розумних технологій. Nissan — це про характер, інновації та стиль кожного дня.',
+    lead: 'Працюємо на ринку автомобільних послуг з початку 2008 року — єдиний офіційний представник Nissan в Івано-Франківській області.',
+    services: [
+      'Придбання автомобілів Nissan',
+      'Гарантійне обслуговування',
+      'Сервісне обслуговування',
+      'Діагностика на оригінальному обладнанні Nissan',
+    ],
+    legal: '/nissan_info/',
+  },
+  {
+    id: 'mitsubishi', brand: 'Mitsubishi', company: 'Альянс-А', type: 'new', logo: 'mitsubishi', photo: 'dc-mitsubishi', car: 'mitsubishi-l200',
+    role: 'Офіційний дилер Mitsubishi',
+    address: 'Калуське шосе, 2К',
+    hotline: '0 800 330 686',
+    site: 'http://mitsubishi-motors.if.ua/', siteLabel: 'mitsubishi-motors.if.ua',
+    instagram: 'https://www.instagram.com/mitsubishi.if/', insta: 'mitsubishi.if',
+    instaText: 'Міцність, витривалість і рух уперед — дивись, як працює Mitsubishi в Альянсі. Новини, авто, люди!',
+    lead: 'ТОВ «Альянс-А» — офіційний дилер Mitsubishi в Івано-Франківську та області. В автосалоні представлений повний модельний ряд.',
+    services: [
+      'Нові автомобілі Mitsubishi для приватних і корпоративних клієнтів',
+      'Trade-in',
+      'Повний модельний ряд в автосалоні',
+      'Кваліфікована консультація від спеціалістів',
+    ],
+    legal: '/legal_info/',
+  },
+  {
+    id: 'mg', brand: 'MG', company: 'Альянс-А', type: 'new', logo: 'mg', photo: 'dc-mg', car: null,
+    role: 'Офіційний дилер MG',
+    address: 'Калуське шосе, 2К',
+    hotline: '0 800 330 902',
+    site: 'https://mgmotor.if.ua/', siteLabel: 'mgmotor.if.ua',
+    instagram: null, insta: null, instaText: null,
+    lead: 'ТОВ «Альянс-А» — офіційний дилер MG в Івано-Франківську.',
+    services: [
+      'Продаж нових автомобілів MG',
+      'Післяпродажне, гарантійне та післягарантійне обслуговування',
+      'Послуги страхування',
+      'Фінансування та кредитування',
+      'Програма trade-in',
+    ],
+    legal: '/legal_info/',
+  },
+  {
+    id: 'bmwps', brand: 'BMW Premium Selection', company: 'Альянс Преміум', type: 'used', logo: 'bmw', photo: 'dc-bmw', car: null,
+    role: 'Автомобілі з пробігом',
+    address: 'Калуське шосе, 2Н',
+    hotline: '0 800 330 979',
+    site: null, siteLabel: null,
+    instagram: null, insta: null, instaText: null,
+    lead: 'BMW з пробігом в автоцентрі «Альянс Преміум» — офіційного дилера BMW в Івано-Франківську.',
+    services: [
+      'Продаж автомобілів BMW з пробігом',
+      'Програма Trade-in',
+      'Кредит, лізинг та страхування',
+    ],
+    legal: '/legal_info/',
+  },
+  {
+    id: 'dwa', brand: 'Das WeltAuto', company: 'Програма Volkswagen AG', type: 'used', logo: 'dwa', photo: 'dc-dwa', car: null,
+    role: 'Автомобілі з пробігом',
+    address: null, hotline: null,
+    site: 'https://www.dasweltauto.ua/haendler/vw/24260/', siteLabel: 'dasweltauto.ua',
+    instagram: null, insta: null, instaText: null,
+    lead: 'Das WeltAuto — всесвітньо відома програма концерну Volkswagen AG у сфері автомобілів з пробігом.',
+    services: [
+      'Високі стандарти обслуговування',
+      'Відмінний технічний та зовнішній стан автомобілів',
+      'Унікальні послуги та пропозиції, щоб ваші подорожі були безпечними, комфортними і радісними',
+    ],
+    legal: null,
+  },
+  {
+    id: 'market', brand: 'Альянс Маркет', company: 'Мультибрендовий центр', type: 'used', logo: 'market', photo: 'dc-market', car: null,
+    role: 'Автомобілі з пробігом',
+    address: null, hotline: null,
+    site: 'http://alliancemarket.if.ua', siteLabel: 'alliancemarket.if.ua',
+    instagram: null, insta: null, instaText: null,
+    lead: 'Альянс Маркет — мультибрендова компанія, в основі якої купівля, продаж та обслуговування автомобілів з пробігом.',
+    services: [
+      'Прозорість при купівлі авто та обслуговуванні',
+      'Відмінний технічний стан автомобілів',
+      'Юридичний супровід під час купівлі',
+    ],
+    legal: null,
+  },
+];
+
+// From the "Юридична інформація" page
+export const centers = [
+  { name: 'Альянс Преміум — BMW', address: 'Калуське шосе, 2Н', hotline: '0 800 330 979', rules: '/bmw_info/' },
+  { name: 'BMW Premium Selection', address: 'Калуське шосе, 2Н', hotline: '0 800 330 979', rules: '/legal_info/' },
+  { name: 'Альянс-ІФ — Volkswagen', address: 'вул. Надрічна, 7', hotline: '0 800 330 959', rules: '/vw_info/' },
+  { name: 'Альянс-ІФ — Škoda', address: 'Калуське шосе, 2М', hotline: '0 800 330 560', rules: '/legal_info/' },
+  { name: 'Альянс-ІФ — Mazda', address: 'Калуське шосе, 2М', hotline: '0 800 330 940', rules: '/legal_info/' },
+  { name: 'Альянс-ІФ — Suzuki', address: 'Калуське шосе, 2М', hotline: '0 800 330 790', rules: '/legal_info/' },
+  { name: 'Альянс-А — Nissan', address: 'Калуське шосе, 2К', hotline: '0 800 330 980', rules: '/nissan_info/' },
+  { name: 'Альянс-А — Mitsubishi', address: 'Калуське шосе, 2К', hotline: '0 800 330 686', rules: '/legal_info/' },
+  { name: 'Альянс-А — MG', address: 'Калуське шосе, 2К', hotline: '0 800 330 902', rules: '/legal_info/' },
+  { name: 'Альянс-А — Ford', address: 'Калуське шосе, 2К', hotline: '0 800 330 680', rules: '/legal_info/' },
+  { name: 'Малярно-кузовний цех', address: 'Калуське шосе, 2К', hotline: '0 800 330 902', rules: '/legal_info/' },
+  { name: 'Альянс Детейлінг', address: 'Калуське шосе, 2Н', hotline: '0 800 330 807', rules: null },
+];
+
+export const detailing = {
+  hotline: '0 800 330 807',
+  viber: '+380342740407',
+  viberLabel: '+38 0342 74 04 07',
+  address: 'Калуське шосе, 2Н',
+  youtube: 'https://www.youtube.com/channel/UCwdYePiQyFM5viSFtgFuEcA',
+};
+
+export const credit = {
+  calculator: 'https://caroncredit.privatbank.ua/credit/alliance?utm_source=alliancegroup',
+};
+
+export const loyaltyForm = 'https://auto-alliance.bitrix24.ua/pub/form/50_zapys_na_programu_loyalnosti_gk_alyans/j5x62i/';
+
+export const tel = (s) => 'tel:+38' + s.replace(/\D/g, '').replace(/^38/, '');

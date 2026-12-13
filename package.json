@@ -1,0 +1,12 @@
+{
+  "name": "alliance-group-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static website of ГК «Альянс» (alliance-group.if.ua)",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node build.mjs && python3 -m http.server 8080 --directory dist"
+  },
+  "engines": { "node": ">=18" }
+}
