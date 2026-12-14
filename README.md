@@ -19,6 +19,13 @@ npm run serve          # зібрати і відкрити на http://localhos
 BASE=/new/ npm run build
 ```
 
+### GitHub Pages
+
+Workflow `.github/workflows/static.yml` при кожному push у гілку збирає сайт із префіксом
+репозиторію (`BASE=/alliance-group/`) і публікує папку `dist/`. Адреса:
+https://nevnineug.github.io/alliance-group/ . Canonical-посилання вказують на alliance-group.if.ua,
+тож копія на GitHub Pages не конкурує з основним доменом у пошуку.
+
 ## Структура
 
 ```

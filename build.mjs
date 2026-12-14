@@ -1,6 +1,6 @@
 // Static site generator: node build.mjs  →  dist/
 // Optional: BASE=/sub/path/ node build.mjs  (for hosting under a sub-path)
-import { readdirSync, mkdirSync, writeFileSync, rmSync, cpSync, statSync } from 'node:fs';
+import { readdirSync, mkdirSync, writeFileSync, rmSync, cpSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -16,7 +16,7 @@ cpSync(join(root, 'src/static'), out, { recursive: true, filter: (p) => !p.endsW
 
 // cache-busting version from css+js content
 const h = createHash('md5');
-for (const f of ['css/main.css', 'js/main.js', 'js/config.js']) h.update(String(statSync(join(out, f)).mtimeMs) + f);
+for (const f of ['css/main.css', 'js/main.js', 'js/config.js']) h.update(readFileSync(join(out, f)));
 const v = h.digest('hex').slice(0, 8);
 
 const pagesDir = join(root, 'src/pages');
